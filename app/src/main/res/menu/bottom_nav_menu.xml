@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_bahan"
+        android:icon="@drawable/ic_list"
+        android:title="Bahan" />
+
+    <item
+        android:id="@+id/navigation_cart"
+        android:icon="@drawable/ic_cart"
+        android:title="Keranjang" />
+
+    <item
+        android:id="@+id/navigation_bought"
+        android:icon="@drawable/ic_check_circle"
+        android:title="Dibeli" />
+
+</menu>

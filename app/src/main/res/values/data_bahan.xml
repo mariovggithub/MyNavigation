@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="bahan_names">
+        <item>Beras</item>
+        <item>Gula</item>
+        <item>Garam</item>
+        <item>Minyak Goreng</item>
+        <item>Telur</item>
+        <item>Daging Ayam</item>
+        <item>Daging Sapi</item>
+        <item>Ikan</item>
+        <item>Bawang Merah</item>
+        <item>Bawang Putih</item>
+        <item>Cabai</item>
+        <item>Tomat</item>
+        <item>Wortel</item>
+        <item>Kentang</item>
+        <item>Kol</item>
+        <item>Bayam</item>
+        <item>Kacang Tanah</item>
+        <item>Tahu</item>
+        <item>Tempe</item>
+        <item>Susu</item>
+    </string-array>
+
+    <string-array name="bahan_image_urls">
+        <item>https://images.unsplash.com/photo-1586201375761-83865001e31c</item>
+        <item>https://images.unsplash.com/photo-1587735243475-46e1a6d5e6d7</item>
+        <item>https://images.unsplash.com/photo-1599909533730-c1e7aef0b8bf</item>
+        <item>https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5</item>
+        <item>https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f</item>
+        <item>https://images.unsplash.com/photo-1604503468506-a8da13d82791</item>
+        <item>https://images.unsplash.com/photo-1588347818036-3d1746c6c8c2</item>
+        <item>https://images.unsplash.com/photo-1534766438357-2b8f5b0b0e3d</item>
+        <item>https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb</item>
+        <item>https://images.unsplash.com/photo-1588102094566-48c8eb57c40f</item>
+        <item>https://images.unsplash.com/photo-1583663183477-2e67e1f082cc</item>
+        <item>https://images.unsplash.com/photo-1592924357228-91a4daadcfea</item>
+        <item>https://images.unsplash.com/photo-1598170845058-32b9d6a5da37</item>
+        <item>https://images.unsplash.com/photo-1518977676601-b53f82aba655</item>
+        <item>https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f</item>
+        <item>https://images.unsplash.com/photo-1576045057995-568f588f82fb</item>
+        <item>https://images.unsplash.com/photo-1604667937003-06926d0d3e0a</item>
+        <item>https://images.unsplash.com/photo-1608797178974-15b35a64ede9</item>
+        <item>https://images.unsplash.com/photo-1598511726623-d2e9996892f0</item>
+        <item>https://images.unsplash.com/photo-1563636619-e9143da7973b</item>
+    </string-array>
+</resources>
